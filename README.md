@@ -3,7 +3,7 @@
 # 🚀 Hello World, I'm Oushnik Bhaduri
 
 <!-- TYPING EFFECT BANNER -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Developer;Computer+Vision+Engineer;Full-Stack+Builder;Systems+Thinker" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Backend+%26+AI+Developer;Identity+%26+SSO+Systems;Biometrics+%26+Deepfake+Detection;Privacy+Engineering" alt="Typing SVG" />
 
 <p align="center">
   <em>I build things end-to-end — from database schema to deployed model, from REST API to production server.</em>
@@ -21,7 +21,6 @@
 </a>
 <br><br>
 <img src="https://img.shields.io/badge/Location-Howrah%2C%20West%20Bengal%2C%20India-FF9933?style=flat-square&logoColor=white" alt="Location" />
-<img src="https://img.shields.io/badge/Phone-%2B91%209007633573-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="Phone" />
 
 </div>
 
@@ -29,33 +28,33 @@
 
 ## 👤 About Me
 
-<table border="0">
- <tr>
-    <td width="60%">
-        I'm a Computer Science undergraduate at <strong>Ramakrishna Mission Vidyamandira, Belur Math</strong> with a passion for building and shipping robust software. My work bridges the gap between structured backend engineering and intelligent data-driven models.
-        <br><br>
-        On one end, I engineer <strong>web applications and server systems</strong> — RESTful backends, authentication architectures, and institutional platforms. On the other, I work on <strong>computer vision and deep learning</strong> systems in a professional research capacity, tackling problems in biometrics and identity.
-        <br><br>
-        I value clean architecture, maintainable code, and production systems that are reliable. Backed by a strong foundation in <strong>Mathematics & Statistics</strong>.
-    </td>
-    <td width="40%">
-        <img src="https://cdn.dribbble.com/users/1059773/screenshots/4236103/development-loop-2.gif" width="100%" alt="Development Loop" />
-    </td>
- </tr>
-</table>
+I'm a Computer Science undergraduate (6th Semester) at **Ramakrishna Mission Vidyamandira, Belur Math**, and a Research & Development Intern at **Faceoff Technologies**. I build backend and full-stack systems end to end, from database schema to production server, with a focus on identity, privacy and applied AI.
+
+---
+
+## 🧭 What I Work On
+
+| Domain | Topics |
+|---|---|
+| 🔐 **Identity & Access** | Single sign-on (OpenID Connect), role-based access control, passkeys / WebAuthn, JWT |
+| 🛡️ **Data Privacy** | Consent management, data subject requests, sensitive data discovery |
+| 👁️ **Biometrics & Computer Vision** | Face authentication, liveness detection, emotion recognition |
+| 🕵️ **Media Forensics & OSINT** | Deepfake detection, open-source intelligence tooling |
+| 🏛️ **Institutional Platforms** | Campus portals, leave and meal management, elections, internal ERP |
+| ⚙️ **Engineering Practice** | Docker, deployment scripts, CI, change records and technical documentation |
 
 ---
 
 ## 🛠️ Tech Stack & Toolbelt
 
 ### 🗣️ Languages
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python" /> <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white" alt="C" /> <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" /> <img src="https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 
 ### 🌐 Web & Backend
-<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/REST%20APIs-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" /> <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+<img src="https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" alt="Django" /> <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" /> <img src="https://img.shields.io/badge/REST%20APIs-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST APIs" /> <img src="https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Vue-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue" /> <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
 
 ### 💾 Databases
-<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" />
+<img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Neo4j-008CC1?style=for-the-badge&logo=neo4j&logoColor=white" alt="Neo4j" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 
 ### 🧠 AI / ML & Computer Vision
 <img src="https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" /> <img src="https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" /> <img src="https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
@@ -65,51 +64,31 @@
 
 ---
 
-## 🔍 Core Competencies
-
-- **🔐 Authentication Systems:** JWT, SSO, email verification, Microsoft Graph API integrations, password-less biometric auth.
-- **🏗️ Full-Stack Web Applications:** End-to-end request lifecycle design — browser to DB and back. Live demo: [rkmvmfamily.in](https://rkmvmfamily.in)
-- **💾 Database Design & Management:** Relational schema design (PostgreSQL, MySQL), graph databases (Neo4j), ORM utilization, 500+ record management.
-- **👁️ Computer Vision & Biometrics:** Real-time facial recognition, eye-state detection, facial emotion recognition (FER), liveness detection pipelines.
-- **🤖 AI-Integrated Systems:** Deep learning with PyTorch, feature extraction, end-to-end model integration in production backends.
-
----
-
 ## 🚀 Featured Projects
 
-### 🔐 Django Authentication System
-> *Secure RESTful API with JWT, email verification, and SSO workflows*
+### 🏫 Vidyamandira Parivar — [Live](https://rkmvmfamily.in)
+> *Campus management portal for Ramakrishna Mission Vidyamandira, built with a student team*
 
-Built a production-ready authentication backend with **JWT authentication**, **email verification**, and **SSO** using **Microsoft Graph API**.
+Leave tracking, meal management, gate pass, inventory and role-based dashboards over **500+ institutional records**.
 
-`Django` `PostgreSQL` `JWT` `Microsoft Graph API`
+`PHP` `MySQL` `JavaScript`
 
----
+### 🪪 Central Identity & Single Sign-On
+> *One login across the institution's applications*
 
-### 🏫 Vidyamandira Parivar — [Live Demo](https://rkmvmfamily.in)
-> *College Management Portal — deployed and actively used*
+OpenID Connect sign-on, profile management and secure credential storage with Argon2id.
 
-Full-stack institutional management portal managing **500+ institutional records** including leave tracking, meal management, and inventory via secure CRUD workflows.
+`Python` `PostgreSQL` `OpenID Connect`
 
-`Django` `PostgreSQL` `HTML/CSS` `RESTful APIs`
+### 🧬 FacePay — Biometric Payment Authentication
+> *Password-less payments using face verification*
 
----
-
-### 🧬 Face Authentication & Identity Analysis System
-> *Password-less biometric payment app with forensic identity mapping*
-
-End-to-end facial authentication system integrated with a **Neo4j graph database** for relationship mapping and cross-referencing entity identities.
-
-`Python` `Neo4j` `OpenCV` `PostgreSQL`
-
----
+`FastAPI` `Vue 3` `Python`
 
 ### 👁️ Eye-State Detection & Facial Emotion Recognition
-> *Real-time AI prediction model*
+> *Real-time computer vision module*
 
-Real-time computer vision module for **eye-state detection** and **facial emotion recognition (FER)** using deep learning and advanced feature extraction.
-
-`Python` `PyTorch` `OpenCV` `NumPy`
+`Python` `PyTorch` `OpenCV`
 
 ---
 
@@ -123,7 +102,7 @@ Real-time computer vision module for **eye-state detection** and **facial emotio
 
 #### 🎓 **B.Sc. (Hons.) Computer Science**
 **Ramakrishna Mission Vidyamandira, Belur Math** • *2024 – 2028 (Expected)*
-> 4th Semester (2nd Year) | Relevant Coursework: DSA, DBMS, OS, Networks, Discrete Math, Statistics, OOP
+> 6th Semester | Relevant Coursework: DSA, DBMS, OS, Networks, Discrete Math, Statistics, OOP
 
 #### 🏫 **Higher Secondary (Class XI–XII)**
 **Kalyani Central Model School** • *2022 – 2024* | **82.6% (CBSE)**
@@ -143,24 +122,13 @@ Real-time computer vision module for **eye-state detection** and **facial emotio
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=oushnikbhaduri&show_icons=true&theme=tokyonight&count_private=true" alt="Github Stats" />
-  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oushnikbhaduri&layout=compact&theme=tokyonight&hide=html,css" alt="Top Languages" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=oushnikbhaduri&theme=tokyonight" alt="Contribution overview" />
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=oushnikbhaduri&theme=tokyonight" alt="Github Streak" />
+  <img width="39%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oushnikbhaduri&theme=tokyonight" alt="GitHub stats" />
+  <img width="58%" src="https://streak-stats.demolab.com/?user=oushnikbhaduri&theme=tokyonight" alt="GitHub streak" />
 </p>
-
----
-
-## ⚡ Highlights
-
-- 🔐 Deep expertise in **authentication architectures** — JWT, SSO, biometric, and passwordless flows.
-- 🏗️ Builds the **complete stack**: DB design, backend APIs, frontend, and cloud deployment.
-- 👁️ Professional-level **Computer Vision** — FER, liveness detection, face auth, eye-state analysis.
-- 🌐 Ships **real-world systems** — institutional portal with 500+ live records at [rkmvmfamily.in](https://rkmvmfamily.in).
-- 📐 Solid foundations in **Mathematics & Statistics**.
-- 🏆 Award-winning academic researcher in **privacy-preserving biometrics**.
 
 ---
 
